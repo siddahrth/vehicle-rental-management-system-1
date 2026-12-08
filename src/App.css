@@ -1,0 +1,449 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172238;
+  background: #f7f8fb;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fb;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* NAVBAR */
+
+.topbar {
+  min-height: 75px;
+  background: #111c32;
+  padding: 14px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  background: none;
+  border: none;
+  color: white;
+  font-family: 'Manrope', sans-serif;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.brand span {
+  color: #fb923c;
+}
+
+.topbar nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.topbar nav button {
+  background: transparent;
+  border: none;
+  color: #d5dbea;
+  padding: 10px 13px;
+  border-radius: 8px;
+}
+
+.topbar nav button:hover,
+.topbar nav button.active {
+  color: white;
+  background: #273650;
+}
+
+/* PAGE LAYOUT */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.narrow {
+  max-width: 550px;
+}
+
+h1, h2, h3 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  color: #172238;
+}
+
+h1 {
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.muted {
+  color: #788397;
+}
+
+/* PANELS */
+
+.panel {
+  background: white;
+  border: 1px solid #e8edf4;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 22px rgba(20, 35, 60, .05);
+}
+
+/* BUTTONS */
+
+.btn-orange {
+  background: #fb923c;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 20px;
+  font-weight: 700;
+}
+
+.btn-orange:hover {
+  background: #ea7b20;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn {
+  transition: .2s ease;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 440px;
+  background: linear-gradient(120deg, #111c32, #243b5b);
+  padding: 65px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  overflow: hidden;
+}
+
+.hero-copy {
+  max-width: 570px;
+}
+
+.hero h1 {
+  color: white;
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: #fb923c;
+}
+
+.hero p {
+  color: #cbd5e1;
+  font-size: 17px;
+  margin: 20px 0 28px;
+}
+
+.eyebrow {
+  color: #fb923c;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero-car {
+  font-size: 140px;
+}
+
+/* VEHICLE GRID */
+
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* VEHICLE CARD */
+
+.vehicle-card {
+  background: white;
+  border-radius: 17px;
+  overflow: hidden;
+  border: 1px solid #e9edf3;
+  box-shadow: 0 7px 25px rgba(20, 35, 60, .07);
+  transition: .3s ease;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 32px rgba(20, 35, 60, .13);
+}
+
+/* ACTUAL CAR IMAGE */
+
+.car-art {
+  width: 100%;
+  height: 220px;
+  background: #eef2f7;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.car-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s ease;
+}
+
+.vehicle-card:hover .car-art img {
+  transform: scale(1.07);
+}
+
+.vehicle-card .p-3 {
+  padding: 22px !important;
+}
+
+.vehicle-card h3 {
+  font-size: 21px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #fff0e4;
+  color: #e87924;
+  font-size: 12px;
+  font-weight: 800;
+  border-radius: 20px;
+}
+
+.price {
+  color: #fb923c;
+  font-size: 17px;
+}
+
+/* FEATURES */
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.feature-grid .panel {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+/* FILTERS */
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.filters input {
+  flex: 2;
+}
+
+.filters select {
+  flex: 1;
+}
+
+/* FORMS */
+
+.form-control,
+.form-select {
+  border: 1px solid #dce2eb;
+  border-radius: 9px;
+  padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #fb923c;
+  box-shadow: 0 0 0 3px rgba(251, 146, 60, .15);
+}
+
+.form-label {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* BOOKING ESTIMATE */
+
+.estimate {
+  background: #fff4e9;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.estimate strong {
+  color: #e87924;
+  font-size: 19px;
+}
+
+/* BOOKINGS */
+
+.booking-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.booking-row:last-child {
+  border-bottom: none;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.status {
+  background: #fff0df;
+  color: #d97706;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ADMIN STATS */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.stats .panel h2 {
+  color: #fb923c;
+  font-size: 32px;
+}
+
+/* LOGIN */
+
+.footer {
+  text-align: center;
+  padding: 25px;
+  color: #788397;
+  margin-top: 30px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .vehicle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    justify-content: center;
+  }
+
+  .topbar nav {
+    justify-content: center;
+  }
+
+  .vehicle-grid,
+  .feature-grid,
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 45px 7%;
+  }
+
+  .hero-car {
+    display: none;
+  }
+
+  .booking-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section {
+    padding-top: 30px;
+  }
+}
+
+.car-art {
+  width: 100%;
+  height: 230px;
+  background: #f1f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 12px;
+}
+
+.car-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.vehicle-card:hover .car-art img {
+  transform: scale(1.08);
+}
